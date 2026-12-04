@@ -140,3 +140,5 @@ classDiagram
 
     ImportadorGsaService --> ConversorLoteGsaService
     ConversorLoteGsaService --> TradutorLoteGsaService
+    
+    ![Diagrama de Classes](docs/diagrama-classes.png)
