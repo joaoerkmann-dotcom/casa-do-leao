@@ -27,4 +27,4 @@ Sistema de gestão de leilões, compras, vendas e análise financeira desenvolvi
 
 O sistema segue uma organização em camadas dentro de `src/`:
 
-![(diagrama)(/docs/diagrama-classes.png)]
+![(diagrama)](/docs/diagrama-classes.png)
