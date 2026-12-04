@@ -29,4 +29,4 @@ O sistema segue uma organização em camadas dentro de `src/`:
 
 <<<<<<< HEAD
 
-[(diagrama)](/docs/diagrama-classes.png)
+[(diagrama)](docs/diagrama-classes.png)
