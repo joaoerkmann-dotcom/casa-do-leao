@@ -1,4 +1,4 @@
-# Sistema Casa do Leão
+#  Casa do Leão
 
 Sistema de gestão de leilões, compras, vendas e análise financeira desenvolvido em Java com persistência em MySQL, integração com a API externa **GSA Auctions (XML)** e exportação de gráficos gerenciais via **Google Charts**.
 
