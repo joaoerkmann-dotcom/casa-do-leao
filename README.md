@@ -27,6 +27,7 @@ Sistema de gestão de leilões, compras, vendas e análise financeira desenvolvi
 
 O sistema segue uma organização em camadas dentro de `src/`:
 
+<<<<<<< HEAD
 ```text
 Casa_Leao/
 ├── docs/                   # Documentação e diagramas do sistema
@@ -142,3 +143,6 @@ classDiagram
     ConversorLoteGsaService --> TradutorLoteGsaService
     
     ![Diagrama de Classes](docs/diagrama-classes.png)
+=======
+![(diagrama)](/docs/diagrama-classes.png)
+>>>>>>> 72d66cd4fcea2425a9d5e85b8aba0ac40b90e124
